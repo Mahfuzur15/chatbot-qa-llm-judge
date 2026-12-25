@@ -1,0 +1,24 @@
+# yaml-language-server: $schema=https://promptfoo.dev/config-schema.json
+description: Your own chatbot, checked by an AI judge
+prompts: ['{{query}}']
+providers:
+  - id: https
+    label: your-bot
+    config:
+      url: '{{env.WEBHOOK_URL}}'
+      method: POST
+      headers: { Content-Type: application/json }
+      # Change this if your chatbot uses other field names
+      body:
+        query: '{{prompt}}'
+        session_id: 'test-{{sessionId}}'
+        runtime_context: { phone_number: '{{env.PHONE}}', language: en }
+      # The field that holds the reply. Change it if yours is not "output"
+      transformResponse: json.output
+defaultTest:
+  options:
+    transformVars: '{ ...vars, sessionId: context.uuid }' # a new chat for every question
+    provider:
+      id: 'openai:chat:{{env.JUDGE_MODEL}}'
+      config: { temperature: 0 }
+tests: file://../scripts/build-tests.js
