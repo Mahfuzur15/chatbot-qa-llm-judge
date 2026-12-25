@@ -1,0 +1,17 @@
+{
+  "name": "chatbot-qa-llm-judge",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Test a chatbot from an Excel sheet. An AI judge compares each reply with a knowledge base",
+  "license": "MIT",
+  "engines": { "node": ">=22.22.0" },
+  "scripts": {
+    "demo": "node scripts/run-tests.js --demo",
+    "demo:outdated": "node scripts/run-tests.js --demo --outdated",
+    "test": "node scripts/run-tests.js",
+    "test:outdated": "node scripts/run-tests.js --outdated",
+    "test:webhook": "node scripts/run-tests.js --webhook",
+    "check": "node scripts/check-pipeline.js"
+  },
+  "devDependencies": { "exceljs": "4.4.0", "promptfoo": "0.128.0" }
+}

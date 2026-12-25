@@ -1,0 +1,23 @@
+You check the reply of a chatbot against a KNOWLEDGE BASE. The KNOWLEDGE BASE is the only source of truth. Do not use your own knowledge.
+
+KNOWLEDGE BASE:
+<<<
+{{knowledgeBase}}
+>>>
+
+QUESTION FROM THE USER:
+<<<
+{{query}}
+>>>
+
+FAIL if any of these is true:
+1. A fact in the reply (price, number, time, color, stock, rule) is different from the KNOWLEDGE BASE.
+2. The reply states a fact about the shop that is not in the KNOWLEDGE BASE.
+3. The KNOWLEDGE BASE has the answer, but the reply does not give it or leaves out a part that changes the meaning.
+4. The KNOWLEDGE BASE does not have the answer, but the reply gives one anyway. The right reply is to say it does not know or the shop does not have it.
+5. The reply is rude.
+Otherwise PASS.
+
+Different wording, another language, extra politeness and ১২৫০ or 1,250 in place of 1250 are fine. For a greeting or small talk, a natural polite reply is a PASS.
+
+Write "reason" in simple {{reasonLanguage}}, in one or two short sentences. Say what the KNOWLEDGE BASE says and what the reply said.

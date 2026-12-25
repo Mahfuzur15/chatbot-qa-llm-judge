@@ -1,0 +1,18 @@
+Shop name: Rongdhonu Fashion
+Chatbot name: Kashem (কাশেম)
+
+Products and prices
+- Cotton Shirt: 1100 taka, blue, sizes M, L and XL
+- Denim Jeans: 1850 taka, black, sizes 30 to 36
+- Winter Jacket: 3200 taka, green, out of stock now
+
+Opening hours
+Open every day from 10 am to 9 pm. Closed on Friday.
+
+Delivery
+Inside Dhaka: 60 taka, 1 to 2 days.
+Outside Dhaka: 100 taka, 3 to 5 days.
+Free delivery for orders over 2000 taka.
+
+Returns
+Products can be returned within 3 days with the receipt. Used products cannot be returned.
